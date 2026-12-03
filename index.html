@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=>, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body>
-    <title> tarea utn</title>
-    <h1> My feedback form</h1>
+<div>
+    <title> tarea utn </title>
+    <h1> My feedback form </h1>
 <div>
      <label for="name"> ingresa nombre </label>
      <input type="text" id="name">
 </div>
 <div>
-    <label for="email"> ingresa email</label>
-    <input type="text" id="email">
+    <label for="email"> ingresa email </label>
+    <input type="text" id= "email">
 </div>
 <div>
     <label for="password"> ingresa contraseña</label>
@@ -22,46 +22,64 @@
 </div>
 <p> Please check all the emotions that apply to you</p>
     <div>
-        <label for="angry">enojado</label>
+        <label for="angry"> enojado </label>
         <input type="checkbox" id="enojado">
     </div>
       <div>
-        <label for="sad">triste</label>
+        <label for="sad"> triste </label>
         <input type="checkbox" id="triste">
     </div>
       <div>
-        <label for="happy">alegre</label>
+        <label for="happy"> alegre </label>
         <input type="checkbox" id="alegre">
     </div>
       <div>
-        <label for="ambivalent">ambivalente</label>
+        <label for="ambivalent"> ambivalente </label>
         <input type="checkbox" id="ambivalente">
     </div>
 
 <p> How satisfied were you whith our service?</p>
 
     <div>
-        <label for="Very satisfied"> Muy satisfecho</label>
+        <label for="Very satisfied"> Muy satisfecho </label>
         <input type="radio" id="Muy satisfecho">
     </div>
       <div>
-        <label for="satisfied">satisfecho</label>
+        <label for="satisfied"> satisfecho </label>
         <input type="radio" id="satisfecho">
     </div>
       <div>
-        <label for="Didn´t care">Indiferente</label>
+        <label for="Didn´t care"> Indiferente </label>
         <input type="radio" id="Indiferente">
     </div>
       <div>
-        <label for="Dissatisfied"> Insatisfecho</label>
+        <label for="Dissatisfied"> Insatisfecho </label>
         <input type="radio" id="Insatisfecho">
     </div>
     <div>
-        <label for="Very Dissatisfied"> Muy Insatisfecho</label>
+        <label for="Very Dissatisfied"> Muy Insatisfecho </label>
         <input type="radio" id="Muy Insatisfecho">
     </div>
-<p> Further comments</p>
-<label for="Comentarios"> Ingrese Comentario</label>
-<textarea id="Ingrese Comentarios" rows="10" cols="5"></textarea>
+<p> Further comments </p>
+
+<div>
+<label for="Comentarios"> Ingrese Comentario </label>
+<textarea id="Ingrese Comentarios" rows="10" cols="15"> </textarea>
+</div>
+
+<div>
+    <label for="Pais"> Location visit </label>
+    <select id="Pais">
+        <option value="0"> Select location </option>
+        <option value="ar"> argentina </option>
+        <option value="co"> colombia </option>
+        <option value="ch"> chile </option>
+    </select>
+</div>
+<div>
+    <label for="Bio Photo">Foto de Biografia</label>
+    <input type="file" name="Bio Photo" id="Bio Photo" accept=".png.jpg">
+</div>
+<button>Enviar</button>
 </body>
 </html>
